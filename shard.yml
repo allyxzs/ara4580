@@ -1,0 +1,10 @@
+name: ara4580
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Treasure Hunt Planner — Local treasure hunt planner with goals, tasks, deadlines and on-device reminders (ARA 4580, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4580:
+    main: src/main.cr
